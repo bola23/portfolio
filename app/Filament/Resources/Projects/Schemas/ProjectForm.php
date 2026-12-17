@@ -123,7 +123,7 @@ class ProjectForm
             ->schema([
                 Fields::image('thumbnail', 'projects')
                     ->label('Thumbnail / cover image')
-                    ->imageAspectRatio('16:10'),
+                    ->imageEditorAspectRatioOptions(['16:10', '16:9', null]),
                 Repeater::make('images')
                     ->label('Gallery')
                     ->relationship()
